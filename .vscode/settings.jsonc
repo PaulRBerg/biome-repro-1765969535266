@@ -1,0 +1,12 @@
+{
+  "biome.enabled": true,
+  "tailwindCSS.lint.suggestCanonicalClasses": "ignore", // disabled because it conflicts with eslint-plugin-better-tailwindcss
+  "tailwindCSS.validate": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.biome": "explicit",
+    "source.organizeImports.biome": "explicit"
+  },
+  "[json][jsonc]": {
+    "editor.defaultFormatter": "biomejs.biome"
+  }
+}
