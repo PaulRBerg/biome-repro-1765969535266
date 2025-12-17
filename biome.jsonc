@@ -1,20 +1,12 @@
 {
   "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
   "root": true,
-  // Ordered like this so that we override the Ultracite rules we don't want
-  "extends": ["ultracite/core", "@sablier/devkit/biome/base", "@sablier/devkit/biome/ui"],
+  "extends": [
+    "./biome/ultracite.jsonc",
+    "./biome/base.jsonc",
+    "./biome/ui.jsonc"
+  ],
   "files": {
-    "includes": ["**/*.{json,jsonc}"]
-  },
-  "overrides": [
-    {
-      "includes": ["**/*.jsonc"],
-      "json": {
-        "parser": {
-          "allowComments": true,
-          "allowTrailingCommas": true
-        }
-      }
-    }
-  ]
+    "includes": [".{json,jsonc}", "!biome"]
+  }
 }
